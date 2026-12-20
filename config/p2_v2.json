@@ -1,0 +1,1 @@
+{"variant":"v2","status":"ready_for_dev","model":"deepseek-flash","base_url":"https://api.deepseek.com","top_k":5,"auto_threshold":0.85,"vector_weight":0.8,"keyword_weight":0.2,"notes":"候选版，任务范围、适用性、输出校验反馈，待实测"}
